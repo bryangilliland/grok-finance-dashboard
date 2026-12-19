@@ -68,6 +68,49 @@
     </script>
   </section>
   <section class="card p-5">
+    <h2 class="font-semibold mb-2">Market on Close (MOC) Imbalance</h2>
+    <p class="text-sm text-slate-600 mb-4">Closing-auction order imbalance (buy vs sell) published by NYSE/Nasdaq around 3:50 PM ET. Large imbalances can drive the final minutes of trading. Official live data is not freely embeddable.</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div>
+        <h3 class="text-sm font-medium mb-2">SPY Power Hour / Close</h3>
+        <div id="moc_chart" style="height: 380px;"></div>
+        <script type="text/javascript">
+        new TradingView.widget({
+          "autosize": true,
+          "symbol": "AMEX:SPY",
+          "interval": "5",
+          "timezone": "America/New_York",
+          "theme": "light",
+          "style": "1",
+          "locale": "en",
+          "toolbar_bg": "#f1f3f6",
+          "enable_publishing": false,
+          "allow_symbol_change": true,
+          "container_id": "moc_chart",
+          "hide_side_toolbar": false,
+          "range": "1D"
+        });
+        </script>
+      </div>
+      <div class="flex flex-col justify-center space-y-4">
+        <div class="bg-slate-50 p-4 rounded-lg">
+          <p class="text-sm font-medium">Free daily MOC numbers</p>
+          <a href="https://www.financialjuice.com" target="_blank" class="text-emerald-600 hover:underline text-sm block mt-1">FinancialJuice (search “MOC Imbalance”) →</a>
+          <p class="text-xs text-slate-500 mt-2">Posts the headline S&P 500, Nasdaq, Dow, and Mag 7 imbalances shortly after 3:50 PM ET.</p>
+        </div>
+        <div class="bg-slate-50 p-4 rounded-lg">
+          <p class="text-sm font-medium">What to watch</p>
+          <ul class="text-xs text-slate-600 mt-1 space-y-1 list-disc list-inside">
+            <li>Large positive = buy imbalance (potential upward pressure into the close)</li>
+            <li>Large negative = sell imbalance (potential downward pressure)</li>
+            <li>Most useful when the absolute size is multi-billion dollars</li>
+          </ul>
+        </div>
+        <p class="text-xs text-slate-400">Live official imbalance feeds are paid. The chart above lets you watch price action in the final hour.</p>
+      </div>
+    </div>
+  </section>
+  <section class="card p-5">
     <h2 class="font-semibold mb-2">SPY Gamma Exposure (GEX) Map</h2>
     <p class="text-sm text-slate-600 mb-4">Live free GEX levels for SPY (call wall, put wall, gamma flip). Data from public tools — not financial advice.</p>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
